@@ -152,6 +152,13 @@
 
 # 2025-11-23
 - Lightning round - time <= 3 min. each, please! (25 min.)
+- Every agent must have a `void on_time_step()` function. The simulation loop will call `society.on_time_step()` on each iteration.
+  - Society (a singleton!) — will call `on_time_step` on every entity.
+  - Firm
+    - Producer
+    - Distributor
+  - Person
+  - The right way to do this is to define an abstract class `Agent`, from which all agents inherit, and which has a pure virtual function `on_time_step`, which all derived classes must override.
 - Worker allocation
   - We should use aggregate worker abilities to determine a firm's time to completion of a plan.
 - Handling input costs in Product, Plan, and Price Controller. (30 min.)
