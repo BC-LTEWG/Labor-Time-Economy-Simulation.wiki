@@ -1,6 +1,6 @@
 # BC-LTEWG Development Schedule
 
-- 2025-11-16 — Purchases and transfers to send *pull* signals: 
+- [ ] 2025-11-16 — Purchases and transfers to send *pull* signals: 
   - [ ] Person makes purchases at appropriate frequencies.
   - [ ] Distributor exchanges goods for hours on purchases.
   - [ ] Distributor chooses a Producer from whom to order a product in order to maintain the inventory.
