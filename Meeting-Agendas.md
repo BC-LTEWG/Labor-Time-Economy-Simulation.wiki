@@ -158,6 +158,7 @@
     - Producer
     - Distributor
   - Person
+  - Product
   - The right way to do this is to define an abstract class `Agent`, from which all agents inherit, and which has a pure virtual function `on_time_step`, which all derived classes must override.
 - Worker allocation
   - We should use aggregate worker abilities to determine a firm's time to completion of a plan.
