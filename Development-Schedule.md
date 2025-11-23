@@ -1,12 +1,12 @@
 # BC-LTEWG Development Schedule
 
 - 2025-11-16 — Purchases and transfers to send *pull* signals: 
-  - Person makes purchases at appropriate frequencies.
-  - Distributor exchanges goods for hours on purchases.
-  - Distributor chooses a Producer from whom to order a product in order to maintain the inventory.
-  - Producer signals when an order has been accepted (with a plan) and when it is complete.
-  - If no producer produces the product, the distributor must source it from the capitalist economy — or a producer must tool up to produce it.  (Represent this as a black box until later. The decision logic starts in the Distributor.)
-    - Adapt \`Alex’s model with dependency map (Zhejun). 
+  - [ ] Person makes purchases at appropriate frequencies.
+  - [ ] Distributor exchanges goods for hours on purchases.
+  - [ ] Distributor chooses a Producer from whom to order a product in order to maintain the inventory.
+  - [ ] Producer signals when an order has been accepted (with a plan) and when it is complete.
+  - [ ] If no producer produces the product, the distributor must source it from the capitalist economy — or a producer must tool up to produce it.  (Represent this as a black box until later. The decision logic starts in the Distributor.)
+    - [ ] Adapt \`Alex’s model with dependency map (Zhejun). 
 - 2025-11-23 — Production:
   - Implement prices, price computations, and price adjustments.
     - `Product` should have two API functions: `get_costs` and `get_price`.  The former returns a data structure with three fields: a vector of machines, a vector of pairs of raw material and quantity per output product (where the unit is the product’s “natural unit,” the same as the unit used by its producers), and the third is a scalar integer, the necessary living labor.  The latter returns the sum per output product.  How we handle the machine component is TBD.
