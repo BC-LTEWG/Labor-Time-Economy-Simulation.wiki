@@ -1,0 +1,171 @@
+# 2025-06-30
+
+- Thomas Haerdin: Planning Complexity for Model Economies -- https://www.haerdin.se/blog/2021/02/24/planning-complexity-for-model-economies/ (Alex)
+- Simulation modeling of capitalism (Sal)
+- Cockshott, et al., _Classical Econophysics_, Chapter 8 (Joshua)
+- Cockshott, et al., _Classical Econophysics_, Chapter 9 (Zhejun)
+- Reflections on the INDEP meeting and proposals (Amittai)
+
+# 2025-07-07
+- Sal, Zhejun: diagrams of subsystems and discussions.
+- In-kind planning, budgeting, and accounting.
+
+# 2025-07-14
+- Report on SASE (Alex)
+- Code presentations (Zhejun, Sal, Joshua?)
+- Time-money interface
+- Organization: we need an economist; venues for presentation (Amittai)
+- Phase II ideas, including in-kind accounting (Amittai)
+- Action items:
+  - Individual meetings to be scheduled (Amittai)
+  - Alex will contact Sascha Tomič
+  - Zhejun will investigate published research on estimating the money value
+  of labor
+
+# 2025-07-21
+- Updates (Amittai)
+  - Juliet Schor, Sasha Tomic, Richard Wolff.
+  - INDEP thread.
+  https://forum.indep.network/t/a-question-to-ida-comrades-labour-time-accounting-of-inputs/120/2
+  - Zhejun's issues (for discussion), bibliography, and resources.
+
+- Code updates:
+  - Joshua	 	
+  - Sal
+  - Zhejun
+- Thomas's blog posting on in-kind accounting:
+  https://www.haerdin.se/blog/2024/10/08/in-kind-accounting/
+
+# 2025-07-28
+- Code updates and presentations (Joshua, Sal, Zhejun)
+- Publication and presentation targets and deadlines. 
+- Individual innovation -- spreads "instantaneously" throughout the firm.
+- The sector -- other firms in the industry adapt the innovation at various (random) rates, but fairly quickly.
+- The society as a whole sees productivity increases across sectors. (State change.)
+- Options regarding the threshold:
+  - (a) All (or almost all) sectors have seen a decrease in labor time costs of at least x%.
+  - (b) At least y% of all sectors have sen a decrease in labor time costs of at least x%.
+- Options regarding the response:
+  - (a) Prices are recomputed based on new real average costs, sector by sector.
+  - (b) - Compute average decrease in necessary labor time across all sectors as a percentage of current official prices.
+    - Apply that average decrease equally to all prices to for the new official prices.
+
+==============
+2025-08-04
+
+- Code updates from everyone - walking us through the current big picture of what each student is doing and continuing to work on issues. 
+    - Begin thinking about what we are going to try and show with our simulations
+- Theory Q&A session: bring questions about value theory/cybernetics and I'll do my best to answer them! Suggested topics:
+    - The relationship between prices and values within an equilibrium model
+    - Rigorously defining the rate of exploitation
+    - The fundamental Marxian theorem (exploitation is necessary and sufficient for profit)
+    - The transformation problem
+    - The falling rate of profit
+    - The general law of capital accumulation
+    - Anything else (not necessarily relating to value theory!)
+
+# 2025-08-11
+- Presentation day (8/22).
+- Joshua
+- Labor reallocation
+- Zhejun
+- MELT computation techniques
+
+# 2025-08-18
+- Brief report on a conversation with Tom O'Brien and Donal O'Coisdealbha
+- Titles and abstracts
+	- Sal
+	- Zhejun
+- Presentations
+	- Sal
+	- Zhejun
+- Dinner plans?
+
+# 2025-09-14
+- Frequency of future meetings.
+- Immediate next steps:
+  - Rewrite Joshua's code to make it more readable and transparent.
+  - Formalize the relation of simulation step k + 1 to simulation step
+    k as a recurrence relation (or set of recurrence relations)
+    of the form s_{k + 1} = f(s_{k}).
+  - Expand the model, based on a defined basket of essential
+    goods and services.  (Many firms producing, workers entering and
+    leaving the workforce, etc.)
+  - Add into the new framework the recomputation of prices (from
+    Sal's project).
+    -  Hypothesis:  the more different goods and services there are in
+       the basket, the shorter the period before the threshold is met,
+       approaching a point where prices can be recomputed immediately.
+- Longer-term issues to be addressed:
+  - Trade with the money economy -- what regulations would we need and
+    how can we model them?
+  - Managing capital investments.
+    - Amortizing cost.
+    - Theorizing "debt."
+  - Managing labor force relocation.
+  - Modeling new firm creation and firm destruction.
+  - Managing scarcity and harmful outputs.
+- Our research environment:
+  - Robin Hahnel: Participatory Economics, democratic economic planning.
+  - Cockshott and Cottrell: planning by computing inputs and outputs.
+  - Aaron Benanav: Two currencies; plans for transition.
+  - In-kind accounting (Tomas Härdin).
+
+# 2025-10-5
+- Marx's objections to the depreciation model (? — Alex?).
+- Simulation classes so far (Sal).
+- Pace of production (Amittai).
+- Workers, career choices, allocation, and dislocation (Devin).
+
+# 2025-10-19
+- Marx's objections to the depreciation model (? — Alex?).
+- Response to Hahnel — decentralized planning (GIC, IDA) and the economy as a computer (BC-LTEWG) versus explicit society-wide planning (Hahnel) and the economy using computers (Cockshott and Cottrell) (Amittai).
+- Basic supply-demand interactions (Amittai).
+
+# 2025-10-26
+- Brief progress reports (5 min. each) (Sal, Zhejun, Ivan, Alex, Amittai).
+  - (Zhejun: speak with Alex about Ian Wright's paper.)
+- Reading for next time? -- Hal Draper, "The Two Souls of Socialism" (1966): https://www.marxists.org/archive/draper/1966/twosouls/The%20Two%20Souls%20of%20Socialism.pdf .  Cited in the latest episode of the _From Alpha to Omega_ podcast, "Red Flags" (Interview with David Camfield). (Amittai)
+- Ivan on modeling distribution with optimal inventories and ordering policies.
+- Sal: review of current code and next steps.
+
+# 2025-11-2
+- Intro: two aspects of the simulation (Amittai) (5 minutes).
+- Modeling a capitalist economy (Alex) (30 minutes).
+- Modeling inventories (Ivan) (30 minutes).
+- Modeling needs and expertise (Amittai) (20 minutes).
+
+# 2025-11-9
+- Lightning round. (10 min.)
+- Response to paper on Hahnel from Hermann Lueer (Amittai). (2 min.)
+- Zhejun's dependency map and issue.
+- Development procedure and schedule (Amittai).  (15 min.)
+- Algedonics (Amittai). (5 min.)
+- Development progress reports (Sal, Devin, Zhejun). (30 min.)
+  - Trading:  APIs on both sides (Amittai).
+- Queuing theory (Ivan).
+
+# 2025-11-16
+- Lightning round. (10 min.)
+- Tour of the codebase. (Devin, Sal, Zhejun)
+- CCSCNE2026 paper. (Amittai)
+
+# 2025-11-23
+- Lightning round - time <= 3 min. each, please! (25 min.)
+- Handling input costs in Product, Plan, and Price Controller. (30 min.)
+  - Living labor
+    - Set as a random vale (hours, uniformly distributed) per unit per product at simulation start.
+    - The Plan takes the value from the Product.
+    - An innovation may change the actual living labor cost.
+    - The Price Controller periodically recomputes the average and updates each product.
+  - Raw materials
+    - Like living labor, but each product has a map from input product to quantity (not hours).
+    - The Plan gets the quantities and then gets the current costs from the Price Controller.
+    - An innovation may change the quantity of a given input.  (— Or even the choice of inputs — more complicated.)
+    - The Price Controller recomputes the average input quantity for each input for each product?  This implies some transparency about _process_, not just final cost.)
+  - Machinery
+    - Each product has a vector of machines needed to make it.
+    - The firm, in drafting a plan, checks its current stock of machines. It must purchase any machines it lacks. (The required hours must be brought into existence by fiat — ?  It then has to transfer the inverse of those hours to the PRD account.  Maybe there should be a separate machinery "slush fund"?)
+    - The firm should check the status of every machine on every time step and replace a broken or obsolete machine.
+- Follow-ups from lighning round. (? 30 min.)
+- Updates to the schedule and assignment of tasks.
