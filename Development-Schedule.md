@@ -1,8 +1,8 @@
 # BC-LTEWG Development Schedule
 
-- [ ] 2025-11-16 — Purchases and transfers to send *pull* signals: 
-  - [ ] Person makes purchases at appropriate frequencies.
-  - [ ] Distributor exchanges goods for hours on purchases.
+- 2025-11-16 — Purchases and transfers to send *pull* signals: 
+  - [X] Person makes purchases at appropriate frequencies.
+  - [X] Distributor exchanges goods for hours on purchases.
   - [ ] Distributor chooses a Producer from whom to order a product in order to maintain the inventory.
   - [ ] Producer signals when an order has been accepted (with a plan) and when it is complete.
   - [ ] If no producer produces the product, the distributor must source it from the capitalist economy — or a producer must tool up to produce it.  (Represent this as a black box until later. The decision logic starts in the Distributor.)
