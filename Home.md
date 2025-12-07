@@ -5,4 +5,5 @@ Welcome to the BC-LTEWG wiki!
 - Person: Devin
 - Producer: Dennis
 - Distributor: Sal
+- PriceController: Amittai
 - Society: Katie
