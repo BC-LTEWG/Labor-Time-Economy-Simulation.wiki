@@ -5,6 +5,7 @@
   - Create new issues as neccesary.
 - Report: Sal (30 min.)
   - Create new issues as neccesary.
+- Question: overproduction and lack of take-up from a producer or consequences of not producing on time.
 
 ***
 
