@@ -179,3 +179,11 @@
     - The firm should check the status of every machine on every time step and replace a broken or obsolete machine.
 - Follow-ups from lighning round. (? 30 min.)
 - Updates to the schedule and assignment of tasks.
+
+# 2025-12-07
+- Lightning round - time <= 3 min. each, please! (25 min.)
+- New issues: `on_time_step`.
+- Report: Devin (30 min.)
+  - Create new issues as neccesary.
+- Report: Sal (30 min.)
+  - Create new issues as neccesary.
