@@ -1,3 +1,14 @@
+# 2025-12-07
+- Lightning round - time <= 3 min. each, please! (25 min.)
+- New issues: `on_time_step`. (Amittai, 2 min.)
+- Report: Devin (30 min.)
+  - Create new issues as neccesary.
+- Report: Sal (30 min.)
+  - Create new issues as neccesary.
+
+***
+
+
 # 2025-06-30
 
 - Thomas Haerdin: Planning Complexity for Model Economies -- https://www.haerdin.se/blog/2021/02/24/planning-complexity-for-model-economies/ (Alex)
@@ -180,10 +191,3 @@
 - Follow-ups from lighning round. (? 30 min.)
 - Updates to the schedule and assignment of tasks.
 
-# 2025-12-07
-- Lightning round - time <= 3 min. each, please! (25 min.)
-- New issues: `on_time_step`.
-- Report: Devin (30 min.)
-  - Create new issues as neccesary.
-- Report: Sal (30 min.)
-  - Create new issues as neccesary.
