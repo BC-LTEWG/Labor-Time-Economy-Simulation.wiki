@@ -1,9 +1,10 @@
 Welcome to the BC-LTEWG wiki!
 
-# Agents and Owners
+# Entities and Owners
 - Product: Amittai
+- Firm (incl. Plan): Sal & Devin
 - Person: Devin
-- Producer: Dennis
+- Producer: Sal & Devin
 - Distributor: Sal
 - PriceController: Amittai
 - Society: Amittai
