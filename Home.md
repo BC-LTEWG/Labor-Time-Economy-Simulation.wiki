@@ -6,4 +6,4 @@ Welcome to the BC-LTEWG wiki!
 - Producer: Dennis
 - Distributor: Sal
 - PriceController: Amittai
-- Society: Katie
+- Society: Amittai
