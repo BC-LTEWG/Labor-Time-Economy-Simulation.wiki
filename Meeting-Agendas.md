@@ -21,7 +21,7 @@
 - The Beginning of Time
   - Distributors need to have initial inventories. Otherwise, consumers would have to wait, and we do not—and perhaps _should_ not—model that. (It would require distinguishing staple from luxury goods, which is for later.)
 - TESTING!
-  - Docutest.
+  - Doctest.
   - How shall we organize the work?
 - Next steps—high-priority issues and a timeline.
 
