@@ -1,3 +1,30 @@
+# 2025-12-14
+- Lightning round—_please be brief!_—we can come back later to matters requiring discussion.
+- Tidying things up
+  - Repo organization.
+  - Style—see the Style Guide wiki page. In particular: 4 spaces for indentation at each level. Use my `vimrc` configuration file.
+  - Keep interfaces _as small as possible_ and keep concerns separated.
+  - Revisions to `Society` class and consequences to other classes.
+  - The Git workflow
+    - Someone writes a new issue and assigns it. (Issues should be small enough to become manageable PRs.)
+    - The assignee does the work, including tests. (Mark the issue "in progress.")
+    - The author creates a PR and marks the issue "under review."
+    - Reviewers may comment and may request changes.
+    - The author should respond to comments explicitly. The reviewer should mark each comment as "resolved" if and only if it is indeed resolved.
+    - A reviewer A=approves. The reviewer _does not merge_ the changes into `main`.
+    - The author of the PR merges the changes into main.
+    - Everybody else must sync up local repos.
+- Changes to price logic.
+  - In `Product`: living labor and input units are _per unit_,  not per order. (Devin: do you need to change your arithmetic?)
+  - The `Society` constructor initializes input dependencies in a way that avoids cycles.
+  - Machines to be added. `Society` must distinguish machines from other products because `Product` distinguishes them from other inputs, because plans distinguish accounts for machines from other accounts.
+- The Beginning of Time
+  - Distributors need to have initial inventories. Otherwise, consumers would have to wait, and we do not—and perhaps _should_ not—model that. (It would require distinguishing staple from luxury goods, which is for later.)
+- TESTING!
+  - Docutest.
+  - How shall we organize the work?
+- Next steps—high-priority issues and a timeline.
+
 # 2025-12-07
 - Lightning round - time <= 3 min. each, please! (25 min.)
 - New issues: `on_time_step`. (Amittai, 2 min.)
