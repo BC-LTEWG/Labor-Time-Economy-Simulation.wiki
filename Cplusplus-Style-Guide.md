@@ -3,6 +3,11 @@
 - Implementation (source code) files.  Every type definition header file should hav ea corresponding source code file, with the same name, also in UpperCamelCase, but the `.cpp` file name extension.  All functions should be defined out of line, and the out-of-line definitions should be placed in the appropriate source code files.  All `.cpp` source code files should be placed in the `src` top-level directory. `main.cpp` contains the `main` function and belongs in the `src` directory.
 - Makefile.  A project-level makefile should appear as the top level and should be named `makefile`.  Subdirectories may contain makefiles temporarily for development purposes, but they must eventually be removed.
 
+# Code within a File
+- Avoid long lines. Limit lines to 80 characters. Use `:set cc=80` to have Vi draw a vertical line at column 80. (Use `:set cc=` to make the vertical line disappear.)
+- Avoid comments. Use self-explanatory names and clear logic instead.
+- Avoid long functions. If you feel the need for comments or vertical spaces within a function, your function is probably too long and complicated. Each function should "do only one thing and do it well."
+
 # Order Within a File
 The following sections must be separated from each other by single vertical spaces.
 - `#pragma once` declaration (header only).
