@@ -7,13 +7,7 @@
 `git commit -am "... Commit message ..."`<br />
 `git push -u origin <new-branch-name>`
 3. Continue to develop locally on your branch. Push every time you commit.
-4. If anybody else merges into `main` on GitHub, 
-  1. Update your copy of `main` and its reflection in your branch:
-`git switch main`<br />
-`git pull`<br />
-`git switch <your-branch>`<br />
-`git merge main`
-  2. Resolve any conflicts if necessary. Commit and push.
+4. If anybody else merges into `main` on GitHub, update your copy of `main` and its reflection in your branch, See below for this procedure.
 5. When your changes are ready for review, create a new pull request (PR) on GitHub in your branch.
    - Be sure to name your PR appropriately with a short summary description _in the imperative mood_.
    - Make your longer description clear.  Explain the background context if necessary. Outline your plan.
@@ -26,6 +20,15 @@
 `git pull`<br />
 `git switch <your-branch>`<br />
 `git merge main`
+
+# Synchronizing with `main`
+Whenever anybody merges code from a pull request into `main`, and before you create a pull request of your own, always update your local copy of `main` and then your branch (which is based on `main`):<br />
+`git switch main`<br />
+`git pull`<br />
+`git switch <your-branch>`<br />
+`git merge main`
+Resolve any conflicts if necessary. Commit and push. If the contents of `main` embedded within your branch are already the same as the updated `main`, you will not need to commit. If the update is significant, your local Git will probably automatically create a commit and launch your editor (Vi) for any additions to your commit message. Save the message and quit out of Vi (`:wq`), and then enter `git push`.
+
 
 # Reviews
 You must request a review (through a GitHub _pull request_ before your code can become part of the `main` branch of the repository. You must obtain at least one approval from a reviewer before merging.
