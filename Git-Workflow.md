@@ -26,7 +26,7 @@ Whenever anybody merges code from a pull request into `main`, and before you cre
 `git switch main`<br />
 `git pull`<br />
 `git switch <your-branch>`<br />
-`git merge main`
+`git merge main`<br />
 Resolve any conflicts if necessary. Commit and push. If the contents of `main` embedded within your branch are already the same as the updated `main`, you will not need to commit. If the update is significant, your local Git will probably automatically create a commit and launch your editor (Vi) for any additions to your commit message. Save the message and quit out of Vi (`:wq`), and then enter `git push`.
 
 
