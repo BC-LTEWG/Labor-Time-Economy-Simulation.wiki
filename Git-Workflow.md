@@ -15,7 +15,7 @@
    - Choose at least one reviewer.
 6. Respond to reviewers' comments explicitly. Let the reviewer mark the comments "resolved" if that is appropriate.
 7. When your code is approved, merge it into `main` on GitHub.
-8. Be sure to update your local copy of `main` (see below).
+8. Be sure to update your local copy of `main` (see [[#Synchronizing_with_`main`|below]]).
 
 # Synchronizing with `main`
 Whenever anybody merges code from a pull request into `main`, and before you create a pull request of your own, always update your local copy of `main` and then your branch (which is based on `main`):<br />
