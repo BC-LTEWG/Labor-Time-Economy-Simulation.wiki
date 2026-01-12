@@ -1,3 +1,29 @@
+# 2026-01-12
+- Lightning round: 3-minute timer.
+- The current state of the project
+  - Changes that I have made — reorganization, support for unit tests, initial prices, machinery, and price updates with the Price Controller.
+  - Changes that Sal and Devin have made — accounting for machinery use (Sal), workers’ abilities (Devin), the “bidding” process (Devin), etc.
+- Process
+  - Code review: acknowledging our apparent hierarchy.
+  - Coding style
+  - Before creating a PR, please always
+    - Build the project: run `make` from the `Agent-Based Simulation` directory.  (Then run `make clean`.)
+    - Build and run unit tests: `make tests`, `cd test`, `./run_tests.sh`.
+  - Issue labels: `in process` and `under review`.
+- Plans for this spring
+  - Development
+    - Graphs
+    - Modeling services
+    - Modeling spontaneous productivity improvements
+    - Modeling trade with capitalist economies
+    - Modeling changes in consumer demands, creation of new firms, etc.
+    - Modeling the public sector.
+  - Publication and support
+    - Paper for ACM-SIGECOM (Rome) (2/2).
+    - Posters for CCSCNE2026 (Smith College) (3/1).
+    - Paper for IEEE-SMC (Bellevue) (3/22).
+    - Various grant possibilities
+
 # 2025-12-14
 - Lightning round—_please be brief!_—we can come back later to matters requiring discussion.
 - Tidying things up
