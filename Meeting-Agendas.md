@@ -4,7 +4,7 @@
   - Changes that I have made — reorganization, support for unit tests, initial prices, machinery, and price updates with the Price Controller.
   - Changes that Sal and Devin have made — accounting for machinery use (Sal), workers’ abilities (Devin), the “bidding” process (Devin), etc.
 - Process
-  - Code review: acknowledging our apparent hierarchy.
+  - Code review: acknowledging our apparent hierarchy
   - Coding style
   - Before creating a PR, please always
     - Build the project: run `make` from the `Agent-Based Simulation` directory.  (Then run `make clean`.)
