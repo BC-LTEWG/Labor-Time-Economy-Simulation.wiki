@@ -9,5 +9,7 @@
 | | | | | | **July 06 - 10, 2026**: Conference date | |
 | IEEE SMC 2026| IEEE International Conference on Systems, Man and Cybernetics |Provides an international forum for researchers, educators, and practitioners to learn, share knowledge, report most recent innovations and developments, and exchange ideas and advances in all aspects of cybernetics, human- machine systems, and systems science and engineering. The theme of the SMC 2026 conference is “Human-Centric Intelligence: Shaping the Digital Future.” The conference will feature plenary/keynote speakers, workshops, special sessions, tutorials, and networking events. | | Bellvue, WA| **March 22nd, 2026**: Paper submission due| https://www.ieeesmc2026.org/|
 | | | | | | **October 4-7th, 2026**: Conference date | |
+|ICER 2026|22nd annual ACM Conference on International Computing Education Research|Computing Education research|Might be a stretch|Uppsala, SE|Titles, abstracts, and authors due: Friday, February 20th, 2026<br />Full paper submission deadline: Friday, February 27th, 2026<br />Decisions announced: Friday, April 17th, 2026<br />Conference: Tuesday, August 11th through Friday, August 14th 2026.|https://icer2026.acm.org|
+
 
 
