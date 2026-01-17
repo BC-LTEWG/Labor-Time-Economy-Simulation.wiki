@@ -1,8 +1,13 @@
 # 2026-01-18
 - Lightning round: 3-minute timer.
+- Bugs in `Firm` (and elsewhere?) revealed through simulation trace.
 - How to model distributors' prices.
-
-
+- Graphing.
+  - What do we want to graph?
+    - Inventory levels
+    - Orders — placement, bidding, adoption of a plan, completion, price revisions.
+    - Worker allocation
+    - Demand signals?
 
 # 2026-01-12
 - Lightning round: 3-minute timer.
