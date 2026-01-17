@@ -1,3 +1,9 @@
+# 2026-01-18
+- Lightning round: 3-minute timer.
+- How to model distributors' prices.
+
+
+
 # 2026-01-12
 - Lightning round: 3-minute timer.
 - The current state of the project
