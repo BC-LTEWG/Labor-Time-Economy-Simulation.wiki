@@ -8,6 +8,7 @@
     - Orders — placement, bidding, adoption of a plan, completion, price revisions.
     - Worker allocation
     - Demand signals?
+    - Earnings, consumption expenditures
 
 # 2026-01-12
 - Lightning round: 3-minute timer.
