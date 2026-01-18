@@ -2,6 +2,7 @@
 - Lightning round: 3-minute timer.
 - Bugs in `Firm` (and elsewhere?) revealed through simulation trace.
 - How to model distributors' prices.
+- Current issues.
 - Graphing.
   - We need to create a logging abstraction that can switch between text traces and the accumulation of data in `std::vector`s or `std::unordered_map`s.
   - What do we want to graph?
