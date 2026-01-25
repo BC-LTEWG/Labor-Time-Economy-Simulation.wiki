@@ -1,3 +1,12 @@
+# 2026-01-23
+- Lightning round: 3-minute timer.
+- CCSCNE2026 🙁.
+- Next: [ACM-SIGCOM](https://ec26.sigecom.org/call-for-contributions-acm/papers/)
+- Code: Consumption and distribution.
+- Code: `Plan` (cleaning up).
+- Code: Logging subsystem.
+- When shall we make the repo public?
+
 # 2026-01-18
 - Lightning round: 3-minute timer.
 - Bugs in `Firm` (and elsewhere?) revealed through simulation trace.
