@@ -1,7 +1,7 @@
 # 2026-01-23
 - Lightning round: 3-minute timer.
 - CCSCNE2026 🙁.
-- Next: [ACM-SIGCOM](https://ec26.sigecom.org/call-for-contributions-acm/papers/)
+- Next: [ACM-SIGECOM](https://ec26.sigecom.org/call-for-contributions-acm/papers/)
 - Code: Consumption and distribution.
 - Code: `Plan` (cleaning up).
 - Code: Logging subsystem.
