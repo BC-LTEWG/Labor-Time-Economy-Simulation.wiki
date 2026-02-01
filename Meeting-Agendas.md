@@ -1,3 +1,10 @@
+# 2026-02-01
+- Meeting cancelled this week because Devin and Sal are at a hackathon.
+- Sending updates to each other by e-mail for this week.
+- We have a scheduling problem next week as well.
+- Next deadline: March 22 (IEEE-SMC).
+- Other research group, _Gesellschaft Nach dem Geld_ ("Society after Money").
+
 # 2026-01-23
 - Lightning round: 3-minute timer.
 - CCSCNE2026 🙁.
