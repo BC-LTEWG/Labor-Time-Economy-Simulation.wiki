@@ -36,3 +36,6 @@ One way is to order a new batch of the product _from itself_, and hold the custo
 When a producer starts executing a plan to produce its product, the plan has a budget to spend on input products, but it may have those input products already in its inventory of input products. It still needs to account for its expenditures on input products as if it had no local stockpiles. So each stockpile needs to have its own account of stored hour credits. Whenever the producer needs input products to execute a production plan, it gets the products from the stockpile and pays for them out by transferring the cost from the plan's budget (input products entry) to the stockpile account. Whenever the stockpile is low and needs to be replenished, the producer orders the goods from another producer, and, when the goods come in, the producer pays for them out of the stockpile account.
 
 It is possible to design the system without input product stockpiles, but, in this case, the producer cannot order a whole batch of input products at a time. It must order exactly as many products as it needs to produce its batch of output products.
+
+<img width="2084" height="786" alt="Screenshot 2026-02-14 at 2 56 24 PM" src="https://github.com/user-attachments/assets/927e8fbf-cba6-4df6-a607-857430f70d44" />
+
