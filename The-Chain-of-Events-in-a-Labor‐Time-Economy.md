@@ -37,5 +37,5 @@ When a producer starts executing a plan to produce its product, the plan has a b
 
 It is possible to design the system without input product stockpiles, but, in this case, the producer cannot order a whole batch of input products at a time. It must order exactly as many products as it needs to produce its batch of output products.
 
-<img width="2084" height="400" alt="Screenshot 2026-02-14 at 2 56 24 PM" src="https://github.com/user-attachments/assets/927e8fbf-cba6-4df6-a607-857430f70d44" />
+<img width="2084" height="350" alt="Screenshot 2026-02-14 at 2 56 24 PM" src="https://github.com/user-attachments/assets/927e8fbf-cba6-4df6-a607-857430f70d44" />
 
