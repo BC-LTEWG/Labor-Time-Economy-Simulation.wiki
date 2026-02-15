@@ -1,13 +1,17 @@
+# Preliminaries
+- Products are generally produced in batches for efficiency's sake. Each kind of product has a current natural "order size," which is what the current state of production determines to be the normal (efficient) number of units of the product to produce in one batch.
+- When a capitalist firm plans to produce a batch of products, it draws up a budget, and then pays money out from that budget for workers' wages, materials, tools and machinery, etc. It gets that money by borrowing it from the bank, so it incurs a debt. When it sells the product, it recoups that money, plus some for profit, and pays off the debt to the bank. In a labor-time economy, the firm still has a budget, but there is no bank. Instead, it borrows the hour credits of work from society as a whole, conceptually, and incurs a debt. This debt is the promise to provide the finished goods to those in the society who need them. When it sells the goods for hour credits, it uses that revenue to pay off its debt, i.e., to track how well it has fulfilled its promise. The GIC calls the budget line item for this debt te _prd_. In this notes below, we shall call it, simply, _debt_ or _debt to society_.
+
 # Without Stockpiles
 
 First, for simplicity, let us review the sequence of events and transactions in a labor-time economy without considering any inventories along the way to store goods locally.
 
 - A person needs a product _p_, so that person buys a unit of _p_ from a distributor.
 - The distributor has a _plan_ to sell a batch ("order size") of units of _p_.
-  - This plan has a (fake) order attached to it in order to identify the product (_p_) and the quantity (one batch, i.e., "order size"). In effect, the distributor orders the _distribution_ of _p_ and hands the order _to itself_ to be filled.
+  - This plan has a (fake) order attached to it so as to identify the product (_p_) and the quantity (one or more batches of size "order size"). In effect, the distributor orders the _distribution_ of _p_ and hands the order _to itself_ to be filled.
   - The plan also includes a _budget_, including
     - The estimated cost of machinery, which is 0 (to simplify matters for now).
-    - The estimated cost of input (upstream) products, which, here, is the price per unit of _p_ times the size of the batch (its "order size").
+    - The estimated cost of input (upstream) products, which, here, is the price per unit of _p_ times the size of the order (some multiple of the product's natural "order size").
     - The estimated labor involved in stocking the shelves, etc.
     - The _debt to society_ incurred by these expenditures. These expenditures bring with them a promise to distribute the goods to customers. The debt takes the form of the additive inverse (the negative) of the sum of the costs in the budget, which, in this case, is simply the cost of labor to distribute the products. (This is the entry called _prd_.)
 - The distributor has to get that batch of products _p_, so it sends an _order_ (a real one!) to a producer for "order size" of _p_. Let's call this producer _A_
