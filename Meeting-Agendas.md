@@ -4,6 +4,7 @@
 - Price controller changes.
 - Bug demo.
 - New Wiki page: chain of events.
+- Modeling the person.
 
 # 2026-02-01
 - Meeting cancelled this week because Devin and Sal are at a hackathon.
