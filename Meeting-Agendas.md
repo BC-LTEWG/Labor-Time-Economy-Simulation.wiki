@@ -1,3 +1,10 @@
+# 2026-02-15
+- Meeting cancelled last week because of overload. Individual meetings were held during the week.
+- Lightning round: 3-minute timer.
+- Price controller changes.
+- Bug demo.
+- New Wiki page: chain of events.
+
 # 2026-02-01
 - Meeting cancelled this week because Devin and Sal are at a hackathon.
 - Sending updates to each other by e-mail for this week.
