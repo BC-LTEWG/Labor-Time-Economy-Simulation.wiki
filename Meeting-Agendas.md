@@ -1,3 +1,11 @@
+# 2026-02-22
+- Lightning round. Under 3 minutes, please!
+- Current state of PRs and issues.
+- Modeling trade (Zhejun)
+- Future stuff
+  - Controlling plans — prices and debts as signals (Amittai)
+  - Modeling risk and the public sector (Amittai)
+
 # 2026-02-15
 - Meeting cancelled last week because of overload. Individual meetings were held during the week.
 - Lightning round: 3-minute timer.
