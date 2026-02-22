@@ -1,7 +1,8 @@
 # 2026-02-22
 - Lightning round. Under 3 minutes, please!
 - Current state of PRs and issues.
-- Modeling trade (Zhejun)
+- Modeling trade (Zhejun) - 10 minutes.
+- Overall review (Alex)
 - Future stuff
   - Controlling plans — prices and debts as signals (Amittai)
   - Modeling risk and the public sector (Amittai)
