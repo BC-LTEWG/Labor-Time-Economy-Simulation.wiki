@@ -1,3 +1,9 @@
+# 2026-03-15
+- Lightning round. Under 3 minutes each, please!
+- Issue #134 (consumption and shopping).
+- Review current issues from oldest to newest.
+- Upcoming: [BEACH Workshop at BC](https://www.boston-ec-hub.com/). Undergrad posters are invited (without review).
+
 # 2026-02-22
 - Lightning round. Under 3 minutes, please!
 - Current state of PRs and issues.
