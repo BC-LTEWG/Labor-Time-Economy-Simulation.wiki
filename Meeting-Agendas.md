@@ -1,5 +1,6 @@
 # 2026-03-15
 - Lightning round. Under 3 minutes each, please!
+- Input and output inventories.
 - Issue #134 (consumption and shopping).
 - Review current issues from oldest to newest.
 - Upcoming: [BEACH Workshop at BC](https://www.boston-ec-hub.com/). Undergrad posters are invited (without review).
