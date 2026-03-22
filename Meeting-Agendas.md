@@ -1,3 +1,10 @@
+# 2026-03-22
+- Lightning round. Under 3 minutes each, please!
+- Modeling worker reallocation.
+- Zhejun's poster.
+- Review current issues from oldest to newest.
+
+
 # 2026-03-15
 - Lightning round. Under 3 minutes each, please!
 - Input and output inventories.
