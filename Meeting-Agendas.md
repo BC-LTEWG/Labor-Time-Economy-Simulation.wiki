@@ -1,3 +1,10 @@
+# 2026-03-29
+- Lightning round. Under 3 minutes each, please!
+- Modeling supply graphs and pipelines (Ivan) - 30 minutes.
+- Poster for BEACH (2026-04-10) - 15 minutes.
+- Making the repo public and restructuring the repo - 15 minutes.
+
+
 # 2026-03-22
 - Lightning round. Under 3 minutes each, please!
 - Modeling worker reallocation.
