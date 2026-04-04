@@ -1,3 +1,10 @@
+# 2026-04-05
+- Lightning round. Under 3 minutes each, please!
+- Workers at firms: workers seem to be added to `workers` only one by one when transferred in.
+  - Producers move workers from `workers` or from the unemployed into a plan's workers, but never move them back to `Firm::workers`.
+  - Distributors never seem to acquire workers at all.
+- Distributors' plans: a distributor only creates a plan in the constructor. What happens when the plan is finished?
+
 # 2026-03-29
 - Lightning round. Under 3 minutes each, please!
 - Modeling supply graphs and pipelines (Ivan) - 30 minutes.
