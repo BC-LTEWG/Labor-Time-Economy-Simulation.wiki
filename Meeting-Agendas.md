@@ -7,6 +7,7 @@
     - Producers move workers from `workers` or from the unemployed into a plan's workers, but never move them back to `Firm::workers`.
     - Distributors never seem to acquire workers at all.
   - Distributors' plans: a distributor only creates plans in its constructor. What happens when the plan is finished?
+- Devin's new list of bugs (Issue #170).
 - BEACH poster.
 - Future challenges in adding or removing people or products.
   - The numbers (goods, people, perhaps machines) need to come from `Society` rather than from `Sim`'s initial settings.
