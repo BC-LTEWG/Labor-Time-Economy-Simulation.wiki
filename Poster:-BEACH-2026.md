@@ -28,6 +28,6 @@ Future:
 
 *Supply Chain Relations Diagram*
 
-<img width="5000" height="720" alt="supply_chain_relations_diagram" src="https://github.com/user-attachments/assets/8881bf2f-aa48-4273-9eb0-9da758d51293" />
+<img width="1437" height="936" alt="image" src="https://github.com/user-attachments/assets/770324c9-2982-4eed-a20b-dd1c8a58875d" />
 
 
