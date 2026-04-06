@@ -24,3 +24,10 @@ Future:
   - Consumption signals favor faster production and higher quality.
 - Modeling services.
 - Modeling a public sector.
+
+
+*Supply Chain Relations Diagram*
+
+<img width="1500" height="720" alt="supply_chain_relations_diagram" src="https://github.com/user-attachments/assets/8881bf2f-aa48-4273-9eb0-9da758d51293" />
+
+
