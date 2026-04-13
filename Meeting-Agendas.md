@@ -1,3 +1,10 @@
+# 2026-04-12
+- Lightning round. Under 3 minutes each, please!
+- Graphic interface (Alex) - 45 minutes.
+- Reorganization of the GitHub repos (Amittai) - 10 minutes.
+- Current issues - 10 minutes.
+
+
 # 2026-04-05
 - Lightning round. Under 3 minutes each, please!
 - New logging features.
