@@ -1,4 +1,4 @@
-# An Agent-Based Simulation Model of a Post-Capitalist Labor-Time Economy: Decentralized Organization and Productivity Distribution
+# An Agent-Based Simulation Model of a Post-Capitalist Labor-Time Economy: Decentralized Planning and Benefits Distribution
 
 We present an agent-based simulation model of a post-capitalist economy based on labor-time accounting, in which goods are priced according to the socially necessary labor time needed &mdash; directly and indirectly &mdash; to produce them, and workers are compensated with non-exchangeable labor-time credits, with no surplus diverted to profit, no property or commodity rents, and no exploitation. The simulation was designed and implemented to explore two interconnected questions: how such an economy can be organized in a realistic, decentralized manner and how it can equitably distribute the benefits of technological productivity improvements.
 
