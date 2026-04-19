@@ -1,3 +1,10 @@
+# 2026-04-19
+- Lightning round. Under 3 minutes each, please!
+- New member: Nathan Lim (?) (Amittai) - 2 minutes.
+- Review Alex's questions about Devin's code (Alex and Devin) - 20 minutes.
+- Steps for the rest of the semester.
+  - Unit tests and refactoring?
+
 # 2026-04-12
 - Lightning round. Under 3 minutes each, please!
 - Graphic interface (Alex) - 45 minutes.
