@@ -1,5 +1,6 @@
 # 2026-04-19
 - Lightning round. Under 3 minutes each, please!
+- Name of new repo (Amittai) - 10 minutes.
 - New member: Nathan Lim (?) (Amittai) - 2 minutes.
 - Review Alex's questions about Devin's code (Alex and Devin) - 20 minutes.
 - Steps for the rest of the semester.
