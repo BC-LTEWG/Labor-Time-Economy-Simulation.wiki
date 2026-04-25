@@ -76,6 +76,25 @@ The PIS isolates the question of how firm-level productivity gains should propag
 
 Two redistribution mechanisms are tested. Under Solution A, prices and wages are adjusted immediately whenever any firm achieves a productivity improvement, so that the labor-time price of a good and the credits earned by workers in that sector fall in real time. Under Solution B, prices and wages are held constant until a collective threshold is met: at least 4 firms within a sector must achieve efficiency gains of at least 4% before an economy-wide price recomputation is triggered. The key metric evaluated across both conditions is purchasing power stability — whether workers in all sectors maintain proportional access to a standard basket of essential goods as productivity improvements accumulate over the simulation horizon.
 
+## 4. Results
+
+### 4.1 Productivity-Incentives Simulation (PIS)
+
+The PIS yields clear and interpretable results across both redistribution mechanisms tested. Simulating 8 sectors over 10,000 cycles representing approximately 27 years of economic activity, the simulation reveals critical differences between immediate and delayed price and wage adjustment in response to firm-level productivity gains.
+
+### 4.1.1 Solution A: Immediate Price and Wage Adjustment
+
+Under Solution A, in which prices and wages are adjusted immediately whenever any firm achieves a productivity improvement, significant purchasing power disparities emerge across sectors. Workers in high-productivity sectors see their working hours drop from 8.0 to under 5.0, reflecting the reduced labor time required to produce their sector's goods. However, their budget allocation becomes increasingly skewed: goods in less productive sectors — most notably healthcare — do not decrease in price at the same rate, becoming disproportionately expensive relative to the reduced earnings of high-productivity workers. While the cost of a standard basket of essential goods falls to 4.777 labor-time hours under this mechanism, the distribution of that cost is highly uneven, creating a two-tier system in which workers in the most productive sectors are paradoxically least able to afford the same living standards as their less productive counterparts. This outcome is particularly perverse from the standpoint of a labor-time economy's core promise: rather than productivity gains benefiting all workers equally, they concentrate disadvantages in the sectors that innovate fastest.
+
+### 4.1.2 Solution B: Delayed, Threshold-Triggered Recomputation
+
+Under Solution B, in which economy-wide price and wage recomputation is triggered only when at least 4 firms in a sector achieve efficiency gains of at least 4%, workers maintain stable purchasing power as hours decline gradually from 8.0 to 7.0 over the full 10,000 cycle horizon. Budget allocation remains balanced across sectors throughout the simulation, with no sector becoming disproportionately expensive relative to others. The cost of a standard basket of essentials remains manageable at 6.953 labor-time hours by cycle 14, compared to an initial cost of 8.000 hours, maintaining proportional access to goods across all sectors regardless of which sectors innovate first or fastest.
+
+### 4.1.3 Key Findings
+
+The simulation results demonstrate that the mechanism by which productivity gains are redistributed has fundamental consequences for purchasing power equity in a labor-time economy. Immediate price and wage adjustment, while intuitive in its simplicity, produces a paradoxical outcome: workers in the most productive sectors are penalized for their sector's innovation, while workers in stagnant sectors maintain their purchasing power by virtue of their sector's lack of improvement. Delayed, threshold-triggered recomputation resolves this paradox by ensuring that no single sector bears the cost of its own productivity gains in isolation. Instead, price adjustments occur only once enough collective improvement has accumulated across the economy, distributing the benefits of innovation broadly rather than concentrating its costs narrowly. This validates Solution B as the more equitable mechanism and suggests that in any practical implementation of a labor-time economy, the timing and coordination of price recomputation must be treated as a core policy design decision rather than a secondary technical consideration.
+
+
 ## Notes
 [^classical-econ]: Adam Smith, _The Wealth of Nations_ (Edinburgh, 1776). Karl Marx, _Capital_, vol. I (...).
 
