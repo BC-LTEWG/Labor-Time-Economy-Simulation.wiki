@@ -30,6 +30,52 @@ Agent-based simulation has become an increasingly prominent tool for modeling ec
 
 A central concern of this thesis is how productivity gains at the firm level should be distributed across an economy. Toivanen and Väänänen (2023) find that innovation and labor market outcomes are deeply intertwined, with technological improvement generating both gains in output and disruptions in employment and wage structures. Martinsson (2022) provides micro-level evidence from Swedish manufacturing linking patent quality and productivity improvements to firm-level outcomes, highlighting that the benefits of innovation are unevenly distributed in capitalist settings. The problem of worker incentives for innovation is well-documented: Kesting and Kappe (2020) show that employee-driven innovation is strongly correlated with workplace conditions that give workers genuine agency over production decisions. IdeaWake (2023) documents Toyota's suggestion program as a real-world example of workers voluntarily contributing productivity improvements when they are not penalized for doing so — a finding that motivates the core design question of this thesis: how to structure a labor-time economy so that firm-level productivity gains benefit all workers rather than concentrating advantages in the most efficient sectors.
 
+## 3. Methods
+
+### 3.1 Simulation Overview
+
+The methodology of this thesis comprises two agent-based simulations implemented in C++, both modeling aspects of a labor-time economy. The first, referred to as the Supply-Demand Signals Simulation (SDSS), models a cybernetically designed supply chain of variable scale, investigating how stable production and pricing can emerge from local feedback interactions between firms and consumers without central planning. The second, referred to as the Productivity-Incentives Simulation (PIS), fixes the economy at 8 sectors over 10,000 cycles and investigates how firm-level productivity gains should be redistributed to preserve purchasing power equity across all workers. Together, the SDSS and PIS address the two core questions of this thesis: how a labor-time economy can be organized, and how it can equitably distribute the benefits of technological improvement.
+
+Both simulations share a common architectural foundation. The economy is modeled as a collection of heterogeneous agents organized into a cybernetic hierarchy, communicating through positive and negative feedback signals rather than receiving instructions from a central authority. Prices are denominated in labor-time units, and workers are compensated in non-exchangeable labor-time credits redeemable solely for consumption. Both simulations advance in discrete time steps, during which each agent evaluates its current state, processes incoming signals, and updates its behavior accordingly.
+
+### 3.2 Agent Design
+
+#### 3.2.1 People
+
+People represent the worker-consumer agents at the base of the supply chain. Each Person is characterized by a set of attributes including labor ability, health, and a consumption basket representing their needs across sectors. At each time step, a Person shops from Distributors according to their needs, exchanging labor-time credits for goods. Their labor ability and health jointly determine the rate at which they can execute production or distribution plans, and Firms collect data on these attributes to predict how long a given plan will take to complete. People also participate in the societal busyness measure — a running average of how long workers are actively engaged versus on standby — which feeds back into the length of the working day.
+
+#### 3.2.2 Distributors
+
+Distributors sit between Producers and People in the supply chain hierarchy. They receive demand signals from People as goods are depleted from their inventory, and use these signals to place orders with Producers. A Distributor's order to a Producer takes the form of a quantity and deadline pair calibrated to exactly match the rate at which its inventory is being depleted, implementing a pull-based replenishment system that prevents overproduction and waste. Distributors also participate in plans, employing workers to execute distribution tasks, and report labor-time expenditure data to the Price Controller.
+
+#### 3.2.3 Producers
+
+Producers convert inputs, machinery, and labor into outputs, forming the productive core of the supply chain. Like Distributors, they receive orders from downstream agents and place orders with upstream Producers for their own inputs. Upon receiving an order, a Producer computes a predicted turnaround time based on its current labor capacity and inventory levels, and sends either an accept signal — along with the predicted completion time — or a reject signal to the ordering firm. If a Producer cannot find any accepting upstream supplier at its requested order size, it scales down its order iteratively in a feedback loop until a supplier can be found. Producers also report the precise labor time expended per unit of output to the Price Controller, enabling continuous price updating.
+
+#### 3.2.4 Price Controller
+
+The Price Controller is the sole centralized component of the simulation, but operates in a limited and reactive capacity rather than as a top-down planner. It continuously receives discrete reports from Firms on the labor time expended to produce each good, and uses these reports to update the socially necessary labor time — and therefore the price — of each product. Rather than recomputing the full Leontief input-output system at every time step, the Price Controller updates only the relevant row and column of the solution when a new report arrives, making it computationally efficient and responsive to real-time changes in production. In the PIS, the Price Controller also implements the recomputation threshold mechanism, triggering economy-wide price and wage adjustments only when at least 4 firms in a sector achieve at least 4% efficiency gains.
+
+### 3.3 Feedback Mechanisms
+
+#### 3.3.1 Demand Signals and Inventory Management
+
+Demand signals are the primary coordination mechanism in the SDSS. When a downstream agent — either a Person or a Distributor — consumes goods from a Firm's inventory, it generates a demand signal proportional to the rate of depletion. Firms use this signal to calibrate their outgoing orders to Producers, matching order size and deadline to the observed depletion rate. This creates an efficient pull force that propagates upstream through the supply chain, ensuring that each level of production responds to actual downstream consumption rather than forecasted demand. The result is a Kanban-style system that naturally tends toward equilibrium between overproduction and underproduction.
+
+#### 3.3.2 Inter-Firm Labor Transfer
+
+When a Firm initiates a production plan but cannot source sufficient labor from the unemployed population alone, it broadcasts a labor request signal specifying the quantity of workers needed. Other Firms evaluate their own busyness — a measure of how long their workers are actively engaged relative to standby time — and respond with a list of transferable workers if their busyness is sufficiently low. If the requesting Firm approves the proposed transfer, the workers are reassigned for the duration of the plan. This mechanism distributes labor across the economy in response to local shortages without requiring a central labor allocation authority.
+
+#### 3.3.3 Societal Busyness and Workday Length
+
+The length of the working day is itself a feedback-driven variable in the SDSS. The simulation tracks societal busyness — the population-wide average of worker activity relative to standby time — and adjusts the working day length accordingly. If societal busyness is too low, indicating widespread underutilization, the working day is shortened to concentrate demand for labor. If busyness is too high, risking labor shortages where every worker is already occupied, the working day is extended. An inefficiency-of-work parameter is used to tune the system toward a target busyness level that maintains a sufficiently large standby population to absorb demand spikes.
+
+### 3.4 Productivity Redistribution (PIS)
+
+The PIS isolates the question of how firm-level productivity gains should propagate through the price and wage system. Eight sectors are simulated over 10,000 discrete cycles, representing approximately 27 years of economic activity. Innovation within each sector follows a Poisson distribution with a base probability of 15% and a variance of 1%, generating productivity improvements of between 1% and 20% per innovation event, with parameters calibrated to Toyota production data to reflect realistic rates of incremental improvement.
+
+Two redistribution mechanisms are tested. Under Solution A, prices and wages are adjusted immediately whenever any firm achieves a productivity improvement, so that the labor-time price of a good and the credits earned by workers in that sector fall in real time. Under Solution B, prices and wages are held constant until a collective threshold is met: at least 4 firms within a sector must achieve efficiency gains of at least 4% before an economy-wide price recomputation is triggered. The key metric evaluated across both conditions is purchasing power stability — whether workers in all sectors maintain proportional access to a standard basket of essential goods as productivity improvements accumulate over the simulation horizon.
+
 ## Notes
 [^classical-econ]: Adam Smith, _The Wealth of Nations_ (Edinburgh, 1776). Karl Marx, _Capital_, vol. I (...).
 
