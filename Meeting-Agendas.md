@@ -1,3 +1,10 @@
+# 2026-04-26
+- Welcome, Nathan!
+- Lightning round. Under 3 minutes each, please!
+- Order size - 30 minutes.
+- Old PR in Trade repo?
+- Pending issues, assignments, appointments.
+
 # 2026-04-19
 - Lightning round. Under 3 minutes each, please!
 - Name of new repo (Amittai) - 10 minutes.
