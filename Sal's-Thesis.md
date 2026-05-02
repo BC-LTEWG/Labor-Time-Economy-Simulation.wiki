@@ -1,7 +1,6 @@
 # An Agent-Based Simulation Model of a Post-Capitalist Labor-Time Economy: Decentralized Planning and Benefits Distribution
 
 ## Abstract
-**[test]** of
 
 We present an agent-based simulation model of a post-capitalist economy based on labor-time accounting, in which goods are priced according to the socially necessary labor time needed &mdash; directly and indirectly &mdash; to produce them, and workers are compensated with non-exchangeable labor-time credits, with no surplus diverted to profit, no property or commodity rents, and no exploitation. The simulation was designed and implemented to explore two interconnected questions: how such an economy can be organized in a realistic, decentralized manner and how it can equitably distribute the benefits of technological productivity improvements.
 
@@ -19,7 +18,7 @@ Agent-based simulation (ABS) is a computational modeling paradigm in which a sys
 
 The theoretical foundation of this thesis draws on the labor theory of value, which holds that the value of a commodity is determined by the socially necessary labor time required to produce it. This idea, developed extensively in classical political economy (Smith, 1776; Marx, 1867), forms the basis of labor-time economics, a system in which prices reflect production costs in terms of labor rather than market-determined exchange values. The Group of International Communists (GIC 1930, 1936) provides one of the most concrete descriptions of this framework, outlining a system of production and distribution in which workers receive credits corresponding to their labor contributions and spend them on goods and services priced at their labor cost. This model eliminates profit and rent as categories entirely, with all productive output returning to workers as consumption. Unlike market socialist or centrally planned alternatives, a labor-time economy resolves the problem of ensuring that supply meets demand, not through price signals or top-down directives, but through a direct and transparent link between contribution and compensation.
 
-**[
+**[**
 Say something here about plans:
 - In the GIC scheme, which we largely follow, firms draft and execute plans.
 - These plans are created by the firms themselves, individually, rather than by a central authority.
@@ -33,7 +32,7 @@ Say something here about plans:
   - In this sense, labor-time credits are a kind of fiat credit currency: the credits are produced whenever needed, but always accompanied by an equal amount of debt.
 - When the firm's output is consumed, the consuming party transfers labor-time credits to the firm, which then adds that amount to _prd_, bringing it closer to 0. The _prd_ line thus records the degree to which the firm's output has indeed been consumed, showing that the work done was indeed needed to be done.
 - If all goes well, when a firm finishes working on a plan, the three input lines are reduced to 0. When the output from the plan is taken up by those who will use it, _prd_ is brought back up to 0.
-]**
+**]**
 
 ### 2.2 Cybernetics and Feedback Control Systems
 
