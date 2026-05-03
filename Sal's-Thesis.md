@@ -127,7 +127,8 @@ The simulation results demonstrate that the mechanism by which productivity gain
 Edits to Make:
 - Change Firms to Producers
 - 
-[thesis.pdf](https://github.com/user-attachments/files/27319198/thesis.pdf)
 
 
+
+[thesis update.pdf](https://github.com/user-attachments/files/27319309/thesis.update.pdf)
 
