@@ -1,4 +1,11 @@
 # 2026-04-26
+- Lightning round. Under 3 minutes each, please!
+- Money and time distribution for our team. (10 minutes)
+- Zhejun — project summary. (15 - 20 minutes)
+- Discussion: initial conditions, busyness, and equilibrium conditions. (45 - 60 minutes)
+  - Corresponding action items.
+
+# 2026-04-26
 - Welcome, Nathan!
 - Lightning round. Under 3 minutes each, please!
 - Order size - 30 minutes.
