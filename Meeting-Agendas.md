@@ -1,4 +1,4 @@
-# 2026-04-26
+# 2026-05-03
 - Lightning round. Under 3 minutes each, please!
 - Money and time distribution for our team. (10 minutes)
 - Zhejun — project summary. (15 - 20 minutes)
