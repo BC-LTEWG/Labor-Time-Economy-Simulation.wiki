@@ -7,6 +7,7 @@
 - Falling wealth issue: updates?
 - Summer priorities
   - Clean up the code base
+  - Machines
   - Model services
   - Model a public sector
   - Introduce productivity improvements
