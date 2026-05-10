@@ -1,6 +1,6 @@
 # 2026-05-10
-- Zhejun's project presentation.
 - Lightning round. Under 3 minutes each, please!
+- Zhejun's project presentation.
 - Time banks.
 - Welcome, Wes!
 - Distributor changes (Sal).
