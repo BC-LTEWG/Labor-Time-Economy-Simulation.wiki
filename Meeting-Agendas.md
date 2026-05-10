@@ -1,3 +1,19 @@
+# 2026-05-10
+- Lightning round. Under 3 minutes each, please!
+- Time banks.
+- Welcome, Wes!
+- Distributor changes (Sal).
+- Falling wealth issue: updates?
+- Summer priorities
+  - Clean up the code base
+  - Model services
+  - Model a public sector
+  - Introduce productivity improvements
+  - Introduce competition (over quality)
+  - Model inventions and changes in tastes or needs
+  - Model trade with money-based economies
+  - Model Systems IV and V.
+
 # 2026-05-03
 - Lightning round. Under 3 minutes each, please!
 - Money and time distribution for our team. (10 minutes)
