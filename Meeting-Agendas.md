@@ -1,4 +1,5 @@
 # 2026-05-10
+- Zhejun's project presentation.
 - Lightning round. Under 3 minutes each, please!
 - Time banks.
 - Welcome, Wes!
