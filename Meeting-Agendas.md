@@ -1,3 +1,16 @@
+# 2026-05-17
+- Lightning round. Under 3 minutes each, please!
+- Wealth divergence.
+- New issues.
+  - Logging API and format (#204).
+  - New class hierarchy (#202).
+    - Where does the mean consumption frequency belong?
+      - Side note: eliminate `mean_consumption_period`. Please do not leave commented-out code in the code base! Please call this out in code reviews.
+    - Keep production batch size?
+  - Safety issues (#191).
+  - Other new issues.
+- Old issues.
+
 # 2026-05-10
 - Lightning round. Under 3 minutes each, please!
 - Zhejun's project presentation.
