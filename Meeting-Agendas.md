@@ -1,6 +1,7 @@
 # 2026-05-17
 - Lightning round. Under 3 minutes each, please!
 - Wealth divergence.
+- Meeting times.
 - New issues.
   - Logging API and format (#204).
   - New class hierarchy (#202).
