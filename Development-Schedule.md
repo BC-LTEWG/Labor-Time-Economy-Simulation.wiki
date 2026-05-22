@@ -1,4 +1,16 @@
-# BC-LTEWG Development Schedule
+# Summer 2026
+  - Clean up the code base.
+  - Implement machine reordering cycle.
+  - Handle discrepancies between debt and cost at the end of a plan.
+  - Model services.
+  - Model a public sector.
+  - Introduce productivity improvements.
+  - Introduce competition over quality.
+  - Model inventions (new products or services) and changes in tastes or needs.
+  - Model trade with money-based economies.
+  - Model Systems IV and V.
+
+# Summer and Fall 2025
 
 - 2025-11-16 — Purchases and transfers to send *pull* signals: 
   - [X] Person makes purchases at appropriate frequencies.
