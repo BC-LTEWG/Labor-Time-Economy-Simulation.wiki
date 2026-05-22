@@ -1,10 +1,10 @@
 # Summer 2026
   - Clean up the code base.
   - Implement machine reordering cycle.
-  - Handle discrepancies between debt and cost at the end of a plan.
   - Model services.
   - Model a public sector.
   - Introduce productivity improvements.
+    - Handle discrepancies between debt and cost at the end of a plan.
   - Introduce competition over quality.
   - Model inventions (new products or services) and changes in tastes or needs.
   - Model trade with money-based economies.
