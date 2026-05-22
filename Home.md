@@ -1,10 +1,16 @@
 Welcome to the BC-LTEWG wiki!
 
-# Entities and Owners
-- Product: Amittai
-- Firm (incl. Plan): Sal & Devin
-- Person: Devin
-- Producer: Sal & Devin
-- Distributor: Sal
-- PriceController: Amittai
-- Society: Amittai
+# Entities
+- Product
+  - ConsumerGood (a Consumable)
+  - Good
+  - Machine
+  - Service (a Consumable)
+- Order
+- Plan
+- Firm (an Agent)
+  - Producer
+  - Distributor
+- Person (an Agent)
+- PriceController
+- Society (an Agent)
