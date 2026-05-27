@@ -3,6 +3,7 @@
 - Funding issues (and loss of Wes)
 - Time banks
 - Debt
+- Concurrency
 - Current issues
 
 # 2026-05-17
