@@ -1,3 +1,10 @@
+# 2026-05-27
+- Lightning round. Under 3 minutes each, please!
+- Funding issues (and loss of Wes)
+- Time banks
+- Debt
+- Current issues
+
 # 2026-05-17
 - Lightning round. Under 3 minutes each, please!
 - Wealth divergence.
