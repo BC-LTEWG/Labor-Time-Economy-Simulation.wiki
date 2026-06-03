@@ -1,3 +1,12 @@
+# 2026-06-03
+- Lightning round. Under 3 minutes each, please!
+- Presentation to IDA (and INDEP) in late summer
+- Services and the public sector
+- Report from Mexico
+  - Advanced and underdeveloped regions
+  - How do we get there from here?
+- Current issues
+
 # 2026-05-27
 - Lightning round. Under 3 minutes each, please!
 - Funding issues (and loss of Wes)
