@@ -2,6 +2,8 @@
 - Lightning round. Under 3 minutes each, please!
 - Presentation to IDA (and INDEP) in late summer
 - Services and the public sector
+  - Theory of FIC
+- Correcting the normalization of the IO matrix that includes consumer goods
 - Report from Mexico
   - Advanced and underdeveloped regions
   - How do we get there from here?
