@@ -1,3 +1,10 @@
+# 2026-06-17
+- Lightning round. Under 3 minutes each, please!
+- Presentation to IDA (and INDEP) in late summer: Sat. 2026-08-29?
+- Uses of debt as a signal
+- Modeling supply chains (Ivan)
+- Current issues
+
 # 2026-06-03
 - Lightning round. Under 3 minutes each, please!
 - Presentation to IDA (and INDEP) in late summer
