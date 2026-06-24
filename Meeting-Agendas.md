@@ -1,3 +1,10 @@
+# 2026-06-24
+- Lightning round. Under 3 minutes each, please!
+- Presentation to IDA (and INDEP) in late summer: Sat. 2026-08-29, time TBD
+- Modeling fixed capital ("machines")
+- Unit testing! (Nathan)
+- Current issues
+
 # 2026-06-17
 - Lightning round. Under 3 minutes each, please!
 - Presentation to IDA (and INDEP) in late summer: Sat. 2026-08-29?
