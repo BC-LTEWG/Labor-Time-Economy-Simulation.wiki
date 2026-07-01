@@ -1,3 +1,9 @@
+# 2026-07-01
+- Lightning round. Under 3 minutes each, please!
+- Price computation options
+- The meaning of a firm's account
+- Current issues
+
 # 2026-06-24
 - Lightning round. Under 3 minutes each, please!
 - Presentation to IDA (and INDEP) in late summer: Sat. 2026-08-29, time TBD
