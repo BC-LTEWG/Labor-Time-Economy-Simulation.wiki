@@ -1,3 +1,12 @@
+# 2026-07-08
+- Lightning round. Under 3 minutes each, please!
+- We are moving too fast and breaking things.
+  - Prioritizing issues.
+  - Keeping algorithms as simple and self-evident (and un-ingenious) as possible.
+  - Making sure that everything is working robustly before moving on to a new goal.
+- Worker allocation bug.
+- Current issues.
+
 # 2026-07-01
 - Lightning round. Under 3 minutes each, please!
 - Price computation options
