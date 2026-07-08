@@ -4,6 +4,7 @@
   - Prioritizing issues.
   - Keeping algorithms as simple and self-evident (and un-ingenious) as possible.
   - Making sure that everything is working robustly before moving on to a new goal.
+  - Minimal functionality goals?
 - Worker allocation bug.
 - Current issues.
 
