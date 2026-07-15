@@ -3,6 +3,7 @@
 - Undergraduate research symposium — August 4, 5, or 11.
 - Check and reorder.
 - Worker allocation.
+- Demand.
 - Bugs, insights, discoveries, questions.
 - Near-term priorities.
 
