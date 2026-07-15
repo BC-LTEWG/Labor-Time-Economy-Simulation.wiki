@@ -1,3 +1,8 @@
+# 2026-07-15
+- Lightning round. Under 3 minutes each, please!
+- Undergraduate research symposium — August 4, 5, or 11.
+- Bugs, insights, discoveries, questions.
+
 # 2026-07-08
 - Lightning round. Under 3 minutes each, please!
 - We are moving too fast and breaking things.
