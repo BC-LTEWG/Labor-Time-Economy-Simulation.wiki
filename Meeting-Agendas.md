@@ -3,6 +3,7 @@
 - Undergraduate research symposium — August 4, 5, or 11.
 - Worker allocation.
 - Bugs, insights, discoveries, questions.
+- Near-term priorities.
 
 # 2026-07-08
 - Lightning round. Under 3 minutes each, please!
