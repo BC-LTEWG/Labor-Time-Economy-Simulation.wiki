@@ -4,6 +4,7 @@
 - Avoiding duplicate orders (PR #283, Devin).
 - Machines.
 - Write-up so far.
+- Release for presentation
 - Employment
 
 # 2026-07-15
