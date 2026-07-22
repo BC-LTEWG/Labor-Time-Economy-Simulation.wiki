@@ -1,5 +1,11 @@
 # 2026-07-15
 - Lightning round. Under 3 minutes each, please!
+- Plans for the CS Department's summer-"end" undergraduate research presentations.
+- Avoiding duplicate orders (PR #283, Devin).
+- Machines.
+
+# 2026-07-15
+- Lightning round. Under 3 minutes each, please!
 - Undergraduate research symposium — August 4, 5, or 11.
 - Check and reorder.
 - Worker allocation.
