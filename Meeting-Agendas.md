@@ -4,6 +4,7 @@
 - Avoiding duplicate orders (PR #283, Devin).
 - Machines.
 - Write-up so far.
+- Employment
 
 # 2026-07-15
 - Lightning round. Under 3 minutes each, please!
