@@ -30,4 +30,6 @@ Future:
 
 <img width="1437" height="936" alt="image" src="https://github.com/user-attachments/assets/770324c9-2982-4eed-a20b-dd1c8a58875d" />
 
+*Final Beach Poster*
 
+[BEACH.pdf](https://github.com/user-attachments/files/30510576/BEACH.pdf)
