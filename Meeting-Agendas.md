@@ -1,3 +1,9 @@
+# 2026-07-29
+- Lightning rounds
+- Review current status - we have achieved stability!!!!!!
+- Performance and number of people/employment transfers
+- Presentation prep
+
 # 2026-07-15
 - Lightning round. Under 3 minutes each, please!
 - Plans for the CS Department's summer-"end" undergraduate research presentations.
