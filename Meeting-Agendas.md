@@ -1,3 +1,15 @@
+# 2026-08-05
+- Lightning rounds.
+- Current status of the code base and Overseer.
+- Any further changes before INDEP presentation time —
+  - Nathan — -02 flag and `DEBUG` compilation.
+  - Amittai — firm accounts.
+  - Devin — work day?
+  - Alex?
+- Undergrad presentations 2026-08-11 — 10 minutes per presentation!
+- INDEP presentation preparations.
+
+
 # 2026-07-29
 - Lightning rounds
 - Review current status - we have achieved stability!!!!!!
