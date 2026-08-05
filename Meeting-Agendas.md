@@ -5,7 +5,7 @@
   - Nathan — -02 flag and `DEBUG` compilation.
   - Amittai — firm accounts.
   - Devin — work day?
-  - Alex?
+  - Alex - new Overseer submodule, etc.
 - Undergrad presentations 2026-08-11 — 10 minutes per presentation!
 - INDEP presentation preparations.
 
