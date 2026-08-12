@@ -1,3 +1,10 @@
+# 2026-08-12
+- Lightning rounds.
+- Undergraduate presentations.
+- Changes to worker transfer mechanism — Issue \#294 and PR \#295 (Alex).
+- Floating work week — Issue \#223 and PR \#258 (Devin).
+
+
 # 2026-08-05
 - Lightning rounds.
 - Current status of the code base and Overseer.
