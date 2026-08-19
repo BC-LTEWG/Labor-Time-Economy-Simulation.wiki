@@ -1,12 +1,12 @@
 # 2026-08-19
-- Lightning rounds
+- Lightning rounds.
 - Presentation prep - who is presenting what?
-- PR #285 - Eventually migrate employment transfer system to workers
-- PR #299 - Work week adjustment prototype demo
-- Final possible tweaks before presentation 
+- PR #285 - Eventually migrate employment transfer system to workers.
+- PR #299 - Work week adjustment prototype demo.
+- Final possible tweaks before presentation
     - `max_order_size` circular dependency
-    - The reorder threshold guard is unnecessary
-    - Demand processing during plan execution instead of at time of reservation
+    - The reorder threshold guard — unnecessary?
+    - Demand processing during plan execution instead of at time of reservation.
 
 # 2026-08-12
 - Lightning rounds.
