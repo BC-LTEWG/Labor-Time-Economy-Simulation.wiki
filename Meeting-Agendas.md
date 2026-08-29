@@ -1,26 +1,23 @@
 # 2026-08-26
 - Presentation drafting.
 ## Order of Presenters at INDEP 2026-08-29 Meeting
-- Introduction: Amittai
-- Supply chain (high level): Nathan
-- System overview: Nathan
-- Initialization: Alex
+- Introduction: Amittai (1-13)
+- System overview first slide: Nathan (15)
+- Design principles: Alex (16-17)
+- Supply chain (high level) + System overview: Nathan (18-24)
+- Initialization: Alex (25-34)
 - Operation:
--   Persons, Firm Intro, Demand, Reordering Decisions: Devin
--   Plan — Basic theory — Amittai
--   Plan Drafting: Devin
--   Plan Starting, Execution, Ending: Amittai
-- Price Controller: Alex
-- Employment Transfers: Alex
+-   Persons, Firm Intro, Demand, Reordering Decisions: Devin (35-42)
+-   Plan — Basic theory — Amittai (43)
+-   Plan Drafting: Devin (44-51)
+-   Plan Starting, Execution, Ending: Amittai (52-58)
+- Price Controller and Employment Transfers: Alex (59-70)
 - Results/Overseer Demo: Alex presenting. Everyone can jump in.
--   Basics (Supply, demand, plans, prices) - Alex
--   Activity - Alex
--   Division of Labor, Busyness - Alex
--   Firm accounts - Amittai
--   FIC: Theory - Alex, Results - Devin
--   Public sector fund: Devin
--   Work week adjustment: Devin
-- Conclusion/future goals: Amittai
+-   Basics (Supply, demand, plans, prices), Activity, Division of Labor, Busyness - Alex (72-88)
+-   Firm accounts - Amittai (89)
+-   FIC: Theory - Alex (90-91)
+-   FIC: Results, Public Sector Fund, Work Week Adjustments - Devin (92-99)
+- Conclusion/future goals: Amittai (100-END)
 
 
 # 2026-08-19
