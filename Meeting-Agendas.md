@@ -1,7 +1,16 @@
 # 2026-10-03
 - Timing of possible submissions in February.
 - Major areas of development for fall 2026.
+  - Joint production
+    - Output inventories, stored-up output
+    - Model by-products
+    - Adaopt new products in catalogues 
+    - Firms change production techniques
+  - Retirement -- life cycle
+  - Trade with a capitalist economy
+  - Model fixed capital
 - The Boston group versus the people outside of Boston -- coordinating.
+- Improved PR procedure
 
 # 2026-08-26
 - Presentation drafting.
