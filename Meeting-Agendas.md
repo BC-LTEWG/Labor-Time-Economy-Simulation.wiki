@@ -1,5 +1,7 @@
 # 2026-10-03
-
+- Timing of possible submissions in February.
+- Major areas of development for fall 2026.
+- The Boston group versus the people outside of Boston -- coordinating.
 
 # 2026-08-26
 - Presentation drafting.
