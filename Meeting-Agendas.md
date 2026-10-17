@@ -1,6 +1,7 @@
 # 2026-10-17
 - Lightning round.
 - Note on how we call each other.
+- Note on workflow.
 - Tooling developments (Fernando and Matej).
 - Goals for the next two weeks.
 - Open issues.
