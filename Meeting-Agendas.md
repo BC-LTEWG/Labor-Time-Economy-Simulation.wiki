@@ -1,3 +1,7 @@
+# 2026-11-07
+- Lightning round.
+- Structure of trade workflow.
+
 # 2026-10-17
 - Lightning round.
 - Note on how we call each other.
