@@ -1,4 +1,10 @@
 # 2026-11-07
+- Individual updates ("lightning round").
+- How much work does trading require, and how should we model it?
+- Other follow-ups (e.g., determinism plans, retirement, output inventory, etc.).
+- AI under labor-time socialism.
+
+# 2026-11-07
 - Lightning round.
 - Structure of trade workflow.
 
