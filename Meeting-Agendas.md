@@ -1,3 +1,8 @@
+# 2026-11-12
+- Individual updates ("lightning round").
+- Current PRs.
+- Current issues.
+
 # 2026-11-07
 - Individual updates ("lightning round").
 - How much work does trading require, and how should we model it?
