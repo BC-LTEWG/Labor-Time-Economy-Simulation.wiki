@@ -1,3 +1,8 @@
+# 2026-11-20
+- Individual updates ("lightning round").
+- Current PRs.
+- Discussion: one hour = one hour and other common objections to the LTE concept.
+
 # 2026-11-12
 - Individual updates ("lightning round").
 - Current PRs.
